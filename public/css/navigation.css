@@ -1,0 +1,48 @@
+nav {
+    background-color: #b91c1c;
+}
+
+nav * {
+    color: #ffffff;
+}
+
+nav a {
+    color: #ffffff;
+}
+
+nav a:hover {
+    color: #e5e7eb;
+}
+
+nav .border-gray-100,
+nav .border-gray-200 {
+    border-color: #7f1d1d !important;
+}
+
+nav button {
+    color: #ffffff;
+}
+
+nav button:hover {
+    color: #e5e7eb;
+}
+
+nav svg {
+    fill: currentColor;
+    stroke: currentColor;
+}
+
+nav a,
+nav button,
+nav span {
+    letter-spacing: 0.14em;
+}
+
+nav .sm\:flex {
+    gap: 2rem;
+}
+
+nav .brand {
+    letter-spacing: 0.25em;
+    margin-right: 2.50rem;
+}
